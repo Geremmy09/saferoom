@@ -1,0 +1,205 @@
+/* VARIABLES DE COLOR (Basadas en tu documento de identidad visual) */
+:root {
+    --bg-main: #0e0e0e; /* Corregido para formato hex válido */
+    --red-accent: #7C1413;
+    --gray-secondary: #524f4e;
+    --text-light: #ffffff;
+    --text-muted: #b3b3b3;
+    
+    --font-titulos: 'Oswald', sans-serif;
+    --font-cuerpo: 'Roboto', sans-serif;
+}
+
+/* RESETEO BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-light);
+    font-family: var(--font-cuerpo);
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 15px 5%;
+    border-bottom: 2px solid var(--red-accent);
+}
+
+.logo-text {
+    font-family: var(--font-titulos);
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.logo-text span {
+    color: var(--red-accent);
+}
+
+.search-bar {
+    display: flex;
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    background-color: var(--gray-secondary);
+    color: var(--text-light);
+    border-radius: 4px 0 0 4px;
+    font-family: var(--font-cuerpo);
+}
+
+.btn-search {
+    padding: 8px 15px;
+    background-color: var(--red-accent);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    font-family: var(--font-titulos);
+    text-transform: uppercase;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin-left: 20px;
+    font-family: var(--font-titulos);
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--red-accent);
+}
+
+.cart-count {
+    background-color: var(--red-accent);
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background: linear-gradient(rgba(14, 14, 14, 0.8), rgba(124, 20, 19, 0.5)), url('https://via.placeholder.com/1920x400/524f4e/ffffff?text=Safe+Room+Background');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 1px solid var(--gray-secondary);
+}
+
+.hero h2 {
+    font-family: var(--font-titulos);
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+/* --- PRODUCTOS --- */
+.productos-container {
+    padding: 50px 5%;
+}
+
+.section-title {
+    font-family: var(--font-titulos);
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-left: 5px solid var(--red-accent);
+    padding-left: 10px;
+}
+
+.grid-productos {
+    display: grid;
+    /* Esto hace que las tarjetas se adapten solas al tamaño de la pantalla */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-producto {
+    background-color: var(--gray-secondary);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(124, 20, 19, 0.4);
+}
+
+.img-placeholder {
+    height: 300px;
+    background-color: #3a3837;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-titulos);
+    color: var(--text-muted);
+    text-align: center;
+    padding: 10px;
+}
+
+.info-producto {
+    padding: 20px;
+}
+
+.info-producto h4 {
+    font-family: var(--font-titulos);
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.categoria {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+.btn-agregar {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--red-accent);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--font-titulos);
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.btn-agregar:hover {
+    background-color: #9c1917;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000000;
+    color: var(--text-muted);
+    border-top: 1px solid var(--gray-secondary);
+    margin-top: 50px;
+}
